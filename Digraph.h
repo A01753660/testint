@@ -1,5 +1,5 @@
 // Grafo dirigido implementado con lista de adyacencia.
-// Basado en el codigo provisto para la actividad.
+// Basado en el codigo para la actividad.
 // Equipo 1
 // Alan Farid Hernandez Sanmartin - A01753660
 // Alejandro Sanchez Calderon - A01754913

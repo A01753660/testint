@@ -1,4 +1,4 @@
-// Actividad Integral de Grafos
+// Actividad Integral 4 - Actividad Integral de Grafos
 // Construye un grafo dirigido con las ip de la bitacora e imprime la ip del
 // nodo con el grado de salida mas alto.
 // Equipo 1
