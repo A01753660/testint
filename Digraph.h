@@ -3,7 +3,7 @@
 // Equipo 1
 // Alan Farid Hernandez Sanmartin - A01753660
 // Alejandro Sanchez Calderon - A01754913
-// Fecha de creacion/modificacion: 02-12-2026
+// Fecha: 02-12-2026
 
 #ifndef DIGRAPH_H_INCLUDED
 #define DIGRAPH_H_INCLUDED
@@ -66,14 +66,14 @@ public:
 
 	// Regresa el número de nodos.
 	// Retorno:
-	//   Cantidad de nodos del grafo.
+	//	Cantidad de nodos del grafo.
 	int nodeCount() {
 		return adjacency.size();
 	}
 
 	// Regresa el numero de arcos.
 	// Retorno:
-	//   Suma de los vecinos de todos los nodos.
+	//	Suma de los vecinos de todos los nodos.
 	int edgeCount() {
 		int total{0};
 		for (const auto &entry : adjacency) {
@@ -84,9 +84,9 @@ public:
 
 	// Regresa el grado de salida de un nodo.
 	// Parametros:
-	//   node: el nodo a consultar.
+	//	node: el nodo a consultar.
 	// Retorno:
-	//   Número de vecinos del nodo, o -1 si no existe.
+	//	Número de vecinos del nodo, o -1 si no existe.
 	int outDegree(T node) {
 		int index{getNodeIndex(node)};
 		if (index == -1) {
@@ -97,7 +97,7 @@ public:
 
 	// Busca los nodos con el grado de salida mas alto.
 	// Retorno:
-	//   Vector con los nods de grado maximo (varios si hay empate).
+	//	Vector con los nods de grado maximo (varios si hay empate).
 	vector<T> maxOutDegreeNodes() {
 		vector<T> result{};
 		int maxDegree{-1};

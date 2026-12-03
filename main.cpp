@@ -4,7 +4,7 @@
 // Equipo 1
 // Alan Farid Hernandez Sanmartin - A01753660
 // Alejandro Sanchez Calderon - A01754913
-// Fecha de creacion/modificacion: 02-12-2026
+// Fecha: 02-12-2026
 
 #include <iostream>
 #include <fstream>
@@ -39,10 +39,10 @@ struct Event {
 
 // Imprime una ip. Si el primer octeto es 0 imprime '-'.
 // Parametros:
-//   os: flujo de salida.
-//   address: ip a imprimir.
+//	os: flujo de salida.
+//	address: ip a imprimir.
 // Retorno:
-//   El flujo de salida.
+//	El flujo de salida.
 ostream& operator<<(ostream &os, const Ip &address) {
 	if (address.o1 == 0) {
 		os << "-";
@@ -55,10 +55,10 @@ ostream& operator<<(ostream &os, const Ip &address) {
 
 // Compara si dos ip son iguales.
 // Parametros:
-//   ip1: la primera ip.
-//   ip2: la segunda ip.
+//	ip1: la primera ip.
+//	ip2: la segunda ip.
 // Retorno:
-//   es true si los cuatro octetos son iguales, false si no.
+//	es true si los cuatro octetos son iguales, false si no.
 bool operator==(const Ip &ip1, const Ip &ip2) {
 	return ip1.o1 == ip2.o1 && ip1.o2 == ip2.o2 && ip1.o3 == ip2.o3
 		&& ip1.o4 == ip2.o4;
@@ -66,9 +66,9 @@ bool operator==(const Ip &ip1, const Ip &ip2) {
 
 // Convierte un texto "a.b.c.d" en una ip.
 // Parametros:
-//   text: texto con la ip, o "-" si no hay ip.
+//	text: texto con la ip, o "-" si no hay ip.
 // Retorno:
-//   La ip leida, o 0.0.0.0 si el texto es "-" o esta vacio.
+//	La ip leida, o 0.0.0.0 si el texto es "-" o esta vacio.
 Ip parseIp(const string &text) {
 	Ip result = {0, 0, 0, 0};
 
@@ -85,10 +85,10 @@ Ip parseIp(const string &text) {
 
 // Convierte una línea de la bitacora en un evento.
 // Parametros:
-//   line: linea de la bitácora.
-//   logEvent: evento donde se guardan los datos.
+//	line: linea de la bitácora.
+//	logEvent: evento donde se guardan los datos.
 // Retorno:
-//   true si la línea tenia los 8 campos, false si no.
+//	true si la línea tenia los 8 campos, false si no.
 bool parseEvent(const string &line, Event &logEvent) {
 	istringstream stream(line);
 	string fields[FIELD_COUNT] = {};
@@ -108,12 +108,12 @@ bool parseEvent(const string &line, Event &logEvent) {
 // Lee la bitacora y agrega un arco de la ip origen a la ip destino por cada
 // evento. Los eventos sin ip origen no generan arco.
 // Parametros:
-//   filename: el nombre de la bitacora.
-//   graph: el grafo donde se agregan los arcos.
-//   events: cuenta los eventos leidos.
-//   skipped: cuenta los eventos sin ip origen.
+//	filename: el nombre de la bitacora.
+//	graph: el grafo donde se agregan los arcos.
+//	events: cuenta los eventos leidos.
+//	skipped: cuenta los eventos sin ip origen.
 // Retorno:
-//   true si se pudo abrir el archivo, false si no.
+//	true si se pudo abrir el archivo, false si no.
 bool readGraph(const string &filename, Digraph<Ip> &graph, int &events,
 		int &skipped) {
 	ifstream file(filename);
@@ -142,7 +142,7 @@ bool readGraph(const string &filename, Digraph<Ip> &graph, int &events,
 
 // Construye el grafo y muestra la ip con el grado de salida mas alto.
 // Retorno:
-//   0 si todo salio bien, 1 si no se pudo leer la bitacora.
+//	0 si todo salio bien, 1 si no se pudo leer la bitacora.
 int main() {
 	Digraph<Ip> graph{};
 	int events = 0;
