@@ -1,3 +1,0 @@
-/workspaces/testint/build/CMakeFiles/actividad_grafos.dir
-/workspaces/testint/build/CMakeFiles/edit_cache.dir
-/workspaces/testint/build/CMakeFiles/rebuild_cache.dir
