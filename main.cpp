@@ -142,7 +142,7 @@ bool readGraph(const string &filename, Digraph<Ip> &graph, int &events,
 
 // Construye el grafo y muestra la ip con el grado de salida mas alto.
 // Retorno:
-//	0 si todo salio bien, 1 si no se pudo leer la bitacora.
+//	0 si todo salio bien y 1 si no se pudo leer la bitacora. 
 int main() {
 	Digraph<Ip> graph{};
 	int events = 0;
