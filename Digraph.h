@@ -8,10 +8,12 @@
 #ifndef DIGRAPH_H_INCLUDED
 #define DIGRAPH_H_INCLUDED
 
+#include <iostream>
 #include <vector>
 #include <algorithm>
 
 using std::vector;
+using std::cout;
 using std::pair;
 
 /**
@@ -112,6 +114,17 @@ public:
 			}
 		}
 		return result;
+	}
+
+	// Pretty print for the adjacency list
+	void print() {
+		for (const auto &entry : adjacency) {
+			cout << entry.first << ": ";
+			for (const auto &neighbor : entry.second) {
+				cout << neighbor << " | ";
+			}
+			cout << "\n";
+		}
 	}
 };
 
