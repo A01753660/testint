@@ -1,4 +1,4 @@
-# Actividad Integral de Grafos
+# Actividad Integral 4 - Actividad Integral de Grafo
 
 ## Equipo 1
 
